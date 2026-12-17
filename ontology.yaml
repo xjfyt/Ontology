@@ -1,0 +1,46 @@
+# ============================================================
+# 本体定义（TBox / 真相源）
+# 知识图谱的"模式层"：只描述类型，不含实例。小而稳定，进版本库。
+# 在本项目里它还有第二个身份：LLM 抽取时的"抽取 schema"——
+# LLM 只能按这里定义的类和关系来抽，从而把非结构化文档转成合规的图。
+# ============================================================
+
+# ---------- 类（实体类型） ----------
+# domain:    所属领域（core=核心共享层；其余为领域模块）
+# required:  必须存在的属性（落成 DozerDB 的"属性存在性"约束；也提示 LLM 重点抽这些）
+# 所有节点额外带全局唯一 uid，作为统一主键 + 跨库(Neo4j<->Milvus)关联键。
+classes:
+  # —— 核心层（跨域连接点）——
+  Organization:    { domain: core,    required: [name] }
+  Employee:        { domain: core,    required: [name, role] }
+  Document:        { domain: core,    required: [title, doc_type] }   # 文件节点：正文不拆，挂载到图
+
+  # —— 产品 / 研发域 ——
+  Product:         { domain: product, required: [name, category] }
+  Feature:         { domain: product, required: [name] }
+  Release:         { domain: product, required: [version, date] }
+
+  # —— 销售 / 客户域 ——
+  Customer:        { domain: sales,   required: [name, region] }
+  Purchase:        { domain: sales,   required: [amount, quantity, date] }
+
+  # —— 供应链域 ——
+  Supplier:        { domain: supply,  required: [name] }
+  Component:       { domain: supply,  required: [name] }
+
+  # —— 财务域 ——
+  FinancialReport: { domain: finance, required: [period] }
+
+# ---------- 关系（关系类型） ----------
+# source/target: 两端允许的类（target 可为列表）。标注 *桥接* 的是跨域关系。
+relationships:
+  DEVELOPED:   { source: Employee,        target: Feature }                 # *桥接* 研发<->产品
+  BELONGS_TO:  { source: Feature,         target: Product }
+  RELEASED_IN: { source: Feature,         target: Release }
+  HAS_RELEASE: { source: Product,         target: Release }
+  PLACED:      { source: Customer,        target: Purchase }
+  OF_PRODUCT:  { source: Purchase,        target: Product }                 # *桥接* 客户<->产品
+  SUPPLIES:    { source: Supplier,        target: Component }
+  USED_IN:     { source: Component,       target: Product }                 # *桥接* 供应商<->产品
+  REPORTED_BY: { source: FinancialReport, target: Organization }            # 财务<->公司
+  ABOUT:       { source: Document,        target: [Organization, Product, Release, Customer, Feature, Supplier, Component, FinancialReport, Purchase, Employee] }

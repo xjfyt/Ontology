@@ -1,0 +1,26 @@
+neo4j:
+  uri: "bolt://127.0.0.1:7687"
+  user: "neo4j"
+  password: ""
+  database: "neo4j"
+
+milvus:
+  uri: "http://127.0.0.1:19530"
+  user: ""
+  password: ""
+  database: "default"
+  collection: "ontology_demo"
+
+embedding:
+  base_url: "http://127.0.0.1:11434/v1/embeddings"
+  api_key: ""
+  model: "bge-m3"
+  query_instruction: ""
+
+llm:
+  base_url: "http://127.0.0.1:11434/v1"
+  api_key: ""
+  model: ""
+
+retrieval:
+  top_k: 3

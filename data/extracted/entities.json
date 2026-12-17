@@ -1,0 +1,254 @@
+[
+  {
+    "uid": "organization-277b43",
+    "class": "Organization",
+    "props": {
+      "uid": "organization-277b43",
+      "name": "云核科技"
+    }
+  },
+  {
+    "uid": "product-93ac0a",
+    "class": "Product",
+    "props": {
+      "uid": "product-93ac0a",
+      "name": "智能网关 G200",
+      "category": ""
+    }
+  },
+  {
+    "uid": "product-3cbfea",
+    "class": "Product",
+    "props": {
+      "uid": "product-3cbfea",
+      "name": "边缘计算盒子 E50",
+      "category": ""
+    }
+  },
+  {
+    "uid": "product-66aa1a",
+    "class": "Product",
+    "props": {
+      "uid": "product-66aa1a",
+      "name": "传感器套件 S10",
+      "category": ""
+    }
+  },
+  {
+    "uid": "employee-08d178",
+    "class": "Employee",
+    "props": {
+      "uid": "employee-08d178",
+      "name": "张伟",
+      "role": "研发工程师"
+    }
+  },
+  {
+    "uid": "employee-ea022e",
+    "class": "Employee",
+    "props": {
+      "uid": "employee-ea022e",
+      "name": "李娜",
+      "role": "AI 算法工程师"
+    }
+  },
+  {
+    "uid": "employee-15314c",
+    "class": "Employee",
+    "props": {
+      "uid": "employee-15314c",
+      "name": "王芳",
+      "role": "嵌入式工程师"
+    }
+  },
+  {
+    "uid": "supplier-677402",
+    "class": "Supplier",
+    "props": {
+      "uid": "supplier-677402",
+      "name": "芯锐半导体"
+    }
+  },
+  {
+    "uid": "supplier-2c62e2",
+    "class": "Supplier",
+    "props": {
+      "uid": "supplier-2c62e2",
+      "name": "精密连接器厂"
+    }
+  },
+  {
+    "uid": "customer-9931f3",
+    "class": "Customer",
+    "props": {
+      "uid": "customer-9931f3",
+      "name": "华东制造集团",
+      "region": "华东"
+    }
+  },
+  {
+    "uid": "component-bff547",
+    "class": "Component",
+    "props": {
+      "uid": "component-bff547",
+      "name": "ARM Cortex-A53 主控芯片"
+    }
+  },
+  {
+    "uid": "component-dfe595",
+    "class": "Component",
+    "props": {
+      "uid": "component-dfe595",
+      "name": "工业级连接器"
+    }
+  },
+  {
+    "uid": "financialreport-bd042c",
+    "class": "FinancialReport",
+    "props": {
+      "uid": "financialreport-bd042c",
+      "period": "2026H1"
+    }
+  },
+  {
+    "uid": "product-5b28b0",
+    "class": "Product",
+    "props": {
+      "uid": "product-5b28b0",
+      "name": "边缘计算盒子E50",
+      "category": "边缘计算设备"
+    }
+  },
+  {
+    "uid": "product-52b5ab",
+    "class": "Product",
+    "props": {
+      "uid": "product-52b5ab",
+      "name": "传感器套件S10",
+      "category": "无线传感器套件"
+    }
+  },
+  {
+    "uid": "feature-006e48",
+    "class": "Feature",
+    "props": {
+      "uid": "feature-006e48",
+      "name": "边缘 AI 推理"
+    }
+  },
+  {
+    "uid": "release-edf765",
+    "class": "Release",
+    "props": {
+      "uid": "release-edf765",
+      "name": "E50 v1.5",
+      "version": "v1.5",
+      "date": "2026-04-20"
+    }
+  },
+  {
+    "uid": "feature-208757",
+    "class": "Feature",
+    "props": {
+      "uid": "feature-208757",
+      "name": "低功耗休眠模式"
+    }
+  },
+  {
+    "uid": "feature-d938d1",
+    "class": "Feature",
+    "props": {
+      "uid": "feature-d938d1",
+      "name": "OTA 远程升级"
+    }
+  },
+  {
+    "uid": "feature-da866e",
+    "class": "Feature",
+    "props": {
+      "uid": "feature-da866e",
+      "name": "Modbus 协议"
+    }
+  },
+  {
+    "uid": "release-9cc1ff",
+    "class": "Release",
+    "props": {
+      "uid": "release-9cc1ff",
+      "name": "G200 v2.1",
+      "version": "v2.1",
+      "date": "2026-03-15"
+    }
+  },
+  {
+    "uid": "customer-813809",
+    "class": "Customer",
+    "props": {
+      "uid": "customer-813809",
+      "name": "南方物流",
+      "region": "华南地区"
+    }
+  },
+  {
+    "uid": "customer-cd55a3",
+    "class": "Customer",
+    "props": {
+      "uid": "customer-cd55a3",
+      "name": "西部能源",
+      "region": "西北地区"
+    }
+  },
+  {
+    "uid": "product-ce5169",
+    "class": "Product",
+    "props": {
+      "uid": "product-ce5169",
+      "name": "智能网关G200",
+      "category": "智能网关"
+    }
+  },
+  {
+    "uid": "purchase-14d269",
+    "class": "Purchase",
+    "props": {
+      "uid": "purchase-14d269",
+      "name": "华东制造集团采购智能网关G200",
+      "amount": 250000,
+      "quantity": 50,
+      "date": "2026-04-10"
+    }
+  },
+  {
+    "uid": "purchase-a72d89",
+    "class": "Purchase",
+    "props": {
+      "uid": "purchase-a72d89",
+      "name": "华东制造集团采购边缘计算盒子E50",
+      "amount": 80000,
+      "quantity": 10,
+      "date": "2026-05-22"
+    }
+  },
+  {
+    "uid": "purchase-b2aa26",
+    "class": "Purchase",
+    "props": {
+      "uid": "purchase-b2aa26",
+      "name": "南方物流采购边缘计算盒子E50",
+      "amount": 160000,
+      "quantity": 20,
+      "date": "2026-05-08"
+    }
+  },
+  {
+    "uid": "purchase-09f9d1",
+    "class": "Purchase",
+    "props": {
+      "uid": "purchase-09f9d1",
+      "name": "西部能源采购传感器套件S10",
+      "amount": 120000,
+      "quantity": 100,
+      "date": "2026-02-18"
+    }
+  }
+]

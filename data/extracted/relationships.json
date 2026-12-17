@@ -1,0 +1,147 @@
+[
+  {
+    "type": "REPORTED_BY",
+    "from": "financialreport-bd042c",
+    "to": "organization-277b43"
+  },
+  {
+    "type": "SUPPLIES",
+    "from": "supplier-677402",
+    "to": "component-bff547"
+  },
+  {
+    "type": "SUPPLIES",
+    "from": "supplier-2c62e2",
+    "to": "component-dfe595"
+  },
+  {
+    "type": "DEVELOPED",
+    "from": "employee-ea022e",
+    "to": "feature-006e48"
+  },
+  {
+    "type": "BELONGS_TO",
+    "from": "feature-006e48",
+    "to": "product-5b28b0"
+  },
+  {
+    "type": "RELEASED_IN",
+    "from": "feature-006e48",
+    "to": "release-edf765"
+  },
+  {
+    "type": "HAS_RELEASE",
+    "from": "product-5b28b0",
+    "to": "release-edf765"
+  },
+  {
+    "type": "USED_IN",
+    "from": "component-bff547",
+    "to": "product-5b28b0"
+  },
+  {
+    "type": "DEVELOPED",
+    "from": "employee-15314c",
+    "to": "feature-208757"
+  },
+  {
+    "type": "BELONGS_TO",
+    "from": "feature-208757",
+    "to": "product-52b5ab"
+  },
+  {
+    "type": "USED_IN",
+    "from": "component-dfe595",
+    "to": "product-52b5ab"
+  },
+  {
+    "type": "DEVELOPED",
+    "from": "employee-08d178",
+    "to": "feature-d938d1"
+  },
+  {
+    "type": "DEVELOPED",
+    "from": "employee-08d178",
+    "to": "feature-da866e"
+  },
+  {
+    "type": "BELONGS_TO",
+    "from": "feature-d938d1",
+    "to": "product-93ac0a"
+  },
+  {
+    "type": "BELONGS_TO",
+    "from": "feature-da866e",
+    "to": "product-93ac0a"
+  },
+  {
+    "type": "RELEASED_IN",
+    "from": "feature-d938d1",
+    "to": "release-9cc1ff"
+  },
+  {
+    "type": "HAS_RELEASE",
+    "from": "product-93ac0a",
+    "to": "release-9cc1ff"
+  },
+  {
+    "type": "USED_IN",
+    "from": "component-bff547",
+    "to": "product-93ac0a"
+  },
+  {
+    "type": "USED_IN",
+    "from": "component-dfe595",
+    "to": "product-93ac0a"
+  },
+  {
+    "type": "PLACED",
+    "from": "customer-9931f3",
+    "to": "purchase-14d269"
+  },
+  {
+    "type": "PLACED",
+    "from": "customer-9931f3",
+    "to": "purchase-a72d89"
+  },
+  {
+    "type": "PLACED",
+    "from": "customer-813809",
+    "to": "purchase-b2aa26"
+  },
+  {
+    "type": "PLACED",
+    "from": "customer-cd55a3",
+    "to": "purchase-09f9d1"
+  },
+  {
+    "type": "OF_PRODUCT",
+    "from": "purchase-14d269",
+    "to": "product-ce5169"
+  },
+  {
+    "type": "OF_PRODUCT",
+    "from": "purchase-a72d89",
+    "to": "product-5b28b0"
+  },
+  {
+    "type": "OF_PRODUCT",
+    "from": "purchase-b2aa26",
+    "to": "product-5b28b0"
+  },
+  {
+    "type": "OF_PRODUCT",
+    "from": "purchase-09f9d1",
+    "to": "product-52b5ab"
+  },
+  {
+    "type": "USED_IN",
+    "from": "component-bff547",
+    "to": "product-3cbfea"
+  },
+  {
+    "type": "USED_IN",
+    "from": "component-dfe595",
+    "to": "product-66aa1a"
+  }
+]
